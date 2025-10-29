@@ -93,7 +93,9 @@ This command will:
 
 ## 👩‍💻 Author
 
-Reem Khalled
-- 💼 Junior QA Engineer
-- 📧 [reemkhaledt@gmail.com](mailto:reemkhaledt@gmail.com))
-- 🔗 [GitHub Profile](https://github.com/reemkhalled)
+**Reem Khaled**  
+💼 *Junior QA Engineer*
+
+📧 [reemkhaledt@gmail.com](mailto:reemkhaledt@gmail.com)  
+🔗 [GitHub Profile](https://github.com/reemkhalled)  
+🌐 [LinkedIn Profile](https://www.linkedin.com/in/reem-k-0a74b3184/)
